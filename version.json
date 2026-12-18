@@ -1,10 +1,18 @@
 {
   "version": "1.0.305",
-  "notes": "Version 1.0.305 — several folders in one report (merge into one result, as partitions or as folders) and more robust folder listing.",
+  "notes": "Version 1.0.305 — several folders in one report, large lists (over 2 million files), client buttons in the report (file list approval, rating and Google review), more robust folder listing, TXT/CSV matching with different path starts, payment currency by program language and a richer live preview.",
   "changelog": [
-    "Several folders in one report: when data from one PC-3000 task was saved to two or more destination drives, choose a folder and click \"Add another folder\". Show them merged into one result (duplicate paths counted once), as partitions (\"Partition 1\", \"Partition 2\") or as nodes named after the folders. Damaged files are still detected by folders such as \"!Problem\", and thumbnails work in every mode.",
-    "More robust folder listing: when a drive stops a directory read, the program reads it again in normal mode instead of silently skipping the remaining folders. If part of the folder still can't be read, it shows a warning with the number of errors and writes the details to pc3000_debug.txt.",
+    "Several folders in one report: when data from one PC-3000 task was saved to two or more destination drives, choose a folder and click \"Add another folder\". Show them merged into one result (duplicate paths counted once), as partitions (\"Partition 1\", \"Partition 2\") or as nodes named after the folders. Damaged files are still detected by folders such as \"!Problem\". Photo thumbnails are created for files from all added folders; the \"Add another folder\" button is also in the thumbnails section and the chosen mode applies to thumbnails too.",
+    "Large lists (over 2 million files): the list stays in the program and the Generator shows it in portions; the HTML report looks the same as usual but is saved as a folder (report.html + data subfolder) and works from disk. Tested with 13 million files. The one-page PDF report works too (no sample photos).",
+    "\"I accept the file list\" button in the HTML report (Settings → Client buttons in the report): the client confirms the list in one click and the lab gets an e-mail with the client's e-mail, date and time, IP, number of files, damaged files and a list checksum — through a free Web3Forms key or your own form address, no mail app needed. The program can ask for the client's e-mail when generating the report.",
+    "\"Rate our work\" button: stars and a comment; \"Post on Google\" copies the text and opens your Google review page, low ratings send a \"Dissatisfied client\" e-mail to the lab. Optional selective mode (against Google rules, at your own risk).",
+    "More robust folder listing: when a drive stops a directory read, the program reads it again in normal mode instead of silently skipping the remaining folders. If part of the folder still can't be read, it shows a warning with the number of errors and writes the details to pc3000_debug.txt. No access to other users' recycle bins ($RECYCLE.BIN\\S-…) is no longer counted as an error.",
+    "A TXT with damaged files now matches the CSV even when the two PC-3000 exports start their paths at different folders (e.g. CSV from \"Photos\\…\" and TXT from \"Documents\\Photos\\…\" or from \"Root\\…\"). Before, the program rejected such a TXT as not matching. If the TXT fits several folders with the same name equally well, the program does not guess — export the TXT from the partition level then.",
     "Generator preview: with several partitions (several CSV files or several folders) the table on the right shows the partition names instead of empty rows.",
-    "User guide: new section on several folders (6 languages, PDF too)."
+    "PDF thumbnails can be turned off: \"Include PDF thumbnails (page 1)\" in the thumbnails section (on by default).",
+    "Payment currency: until the lab chooses one, it is set from the program language (Polish → PLN, Czech → CZK, Hungarian → HUF, Romanian → RON, others → EUR); a manual choice always wins. Bank transfer QR code for PLN and EUR.",
+    "The live preview shows the payment bar, client buttons and, with thumbnails on, a sample gallery (opens in Gallery view).",
+    "Report colors: the preview changes as soon as you click a color or stop moving the pointer, without closing the color picker.",
+    "User guide: new sections on several folders, large lists and client buttons (6 languages, PDF too)."
   ]
 }
