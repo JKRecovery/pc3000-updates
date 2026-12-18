@@ -1,6 +1,6 @@
 {
-  "version": "1.0.305",
-  "notes": "Version 1.0.305 — several folders in one report, large lists (over 2 million files), client buttons in the report (file list approval, rating and Google review), more robust folder listing, TXT/CSV matching with different path starts, payment currency by program language and a richer live preview.",
+  "version": "1.0.306",
+  "notes": "Version 1.0.306 — several folders in one report, large lists (over 2 million files), client buttons in the report (file list approval, rating and Google review), more robust folder listing, TXT/CSV matching with different path starts, payment currency by program language and a richer live preview.",
   "changelog": [
     "Several folders in one report: when data from one PC-3000 task was saved to two or more destination drives, choose a folder and click \"Add another folder\". Show them merged into one result (duplicate paths counted once), as partitions (\"Partition 1\", \"Partition 2\") or as nodes named after the folders. Damaged files are still detected by folders such as \"!Problem\". Photo thumbnails are created for files from all added folders; the \"Add another folder\" button is also in the thumbnails section and the chosen mode applies to thumbnails too.",
     "Large lists (over 2 million files): the list stays in the program and the Generator shows it in portions; the HTML report looks the same as usual but is saved as a folder (report.html + data subfolder) and works from disk. Tested with 13 million files. The one-page PDF report works too (no sample photos).",
@@ -13,6 +13,7 @@
     "Payment currency: until the lab chooses one, it is set from the program language (Polish → PLN, Czech → CZK, Hungarian → HUF, Romanian → RON, others → EUR); a manual choice always wins. Bank transfer QR code for PLN and EUR.",
     "The live preview shows the payment bar, client buttons and, with thumbnails on, a sample gallery (opens in Gallery view).",
     "Report colors: the preview changes as soon as you click a color or stop moving the pointer, without closing the color picker.",
+    "Report: the file list under folders (phone view) no longer stays in the tree after widening the window or rotating the phone.",
     "User guide: new sections on several folders, large lists and client buttons (6 languages, PDF too)."
   ]
 }
